@@ -15,6 +15,903 @@ WARN  - Method run ()V couldn't be decompiled.
 ```
 </details>
 
+<details>
+    <summary>Obfuscated Bytecode</summary>
+
+```
+.method public final run : ()V
+    .code stack 8 locals 7
+L0:     getstatic Field client sb I
+L3:     istore 6
+L5:     getstatic Field kh M I
+L8:     iconst_1
+L9:     iadd
+L10:    putstatic Field kh M I
+L13:    getstatic Field vq D Ljava/lang/String;
+L16:    ifnull L221
+L19:    getstatic Field vq D Ljava/lang/String;
+L22:    invokevirtual Method java/lang/String toLowerCase ()Ljava/lang/String;
+L25:    astore_3
+L26:    aload_3
+L27:    getstatic Field kh lb [Ljava/lang/String;
+L30:    bipush 19
+L32:    aaload
+L33:    invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L36:    iconst_m1
+L37:    ixor
+L38:    ifne L59
+L41:    aload_3
+L42:    getstatic Field kh lb [Ljava/lang/String;
+L45:    bipush 26
+L47:    aaload
+L48:    invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L51:    iconst_m1
+L52:    if_icmpeq L153
+L55:    goto L59
+L58:    athrow
+L59:    getstatic Field vq q Ljava/lang/String;
+L62:    astore 4
+L64:    aload 4
+L66:    getstatic Field kh lb [Ljava/lang/String;
+L69:    bipush 21
+L71:    aaload
+L72:    invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L75:    ifne L132
+L78:    aload 4
+L80:    getstatic Field kh lb [Ljava/lang/String;
+L83:    bipush 22
+L85:    aaload
+L86:    invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L89:    ifne L132
+L92:    goto L96
+L95:    athrow
+L96:    aload 4
+L98:    getstatic Field kh lb [Ljava/lang/String;
+L101:   bipush 16
+L103:   aaload
+L104:   invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L107:   ifne L132
+L110:   goto L114
+L113:   athrow
+L114:   aload 4
+L116:   getstatic Field kh lb [Ljava/lang/String;
+L119:   bipush 20
+L121:   aaload
+L122:   invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L125:   ifeq L221
+L128:   goto L132
+L131:   athrow
+L132:   aload_0
+L133:   getstatic Field kh lb [Ljava/lang/String;
+L136:   bipush 27
+L138:   aaload
+L139:   bipush 39
+L141:   invokevirtual Method kh a (Ljava/lang/String;B)V
+L144:   iload 6
+L146:   ifeq L575
+L149:   goto L153
+L152:   athrow
+L153:   aload_3
+L154:   getstatic Field kh lb [Ljava/lang/String;
+L157:   bipush 23
+L159:   aaload
+L160:   invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L163:   iconst_m1
+L164:   if_icmpeq L221
+L167:   goto L171
+L170:   athrow
+L171:   getstatic Field vq q Ljava/lang/String;
+L174:   ifnull L200
+L177:   goto L181
+L180:   athrow
+L181:   getstatic Field vq q Ljava/lang/String;
+L184:   getstatic Field kh lb [Ljava/lang/String;
+L187:   bipush 25
+L189:   aaload
+L190:   invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L193:   ifeq L221
+L196:   goto L200
+L199:   athrow
+L200:   aload_0
+L201:   getstatic Field kh lb [Ljava/lang/String;
+L204:   bipush 27
+L206:   aaload
+L207:   bipush 39
+L209:   invokevirtual Method kh a (Ljava/lang/String;B)V
+L212:   iload 6
+L214:   ifeq L575
+L217:   goto L221
+L220:   athrow
+L221:   getstatic Field vq q Ljava/lang/String;
+L224:   ifnull L354
+L227:   goto L231
+L230:   athrow
+L231:   getstatic Field vq q Ljava/lang/String;
+L234:   getstatic Field kh lb [Ljava/lang/String;
+L237:   bipush 24
+L239:   aaload
+L240:   invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L243:   ifeq L354
+L246:   goto L250
+L249:   athrow
+L250:   iconst_2
+L251:   istore_3
+L252:   iconst_0
+L253:   istore 4
+L255:   iload 6
+L257:   ifeq L314
+L260:   getstatic Field vq q Ljava/lang/String;
+L263:   iload_3
+L264:   invokevirtual Method java/lang/String charAt (I)C
+L267:   goto L271
+L270:   athrow
+L271:   istore 5
+L273:   iload 5
+L275:   iconst_m1
+L276:   ixor
+L277:   bipush -49
+L279:   if_icmpgt L328
+L282:   iload 5
+L284:   bipush 57
+L286:   if_icmple L298
+L289:   iload 6
+L291:   ifeq L328
+L294:   goto L298
+L297:   athrow
+L298:   iinc 3 1
+L301:   iload 5
+L303:   bipush 48
+L305:   iload 4
+L307:   bipush 10
+L309:   imul
+L310:   isub
+L311:   isub
+L312:   istore 4
+L314:   iload_3
+L315:   iconst_m1
+L316:   ixor
+L317:   getstatic Field vq q Ljava/lang/String;
+L320:   invokevirtual Method java/lang/String length ()I
+L323:   iconst_m1
+L324:   ixor
+L325:   if_icmpgt L260
+L328:   iload 4
+L330:   iconst_m1
+L331:   ixor
+L332:   iload 6
+L334:   ifne L271
+L337:   goto L341
+L340:   athrow
+L341:   bipush -6
+        .catch java/lang/Throwable from L343 to L350 using L353
+        .catch java/lang/Throwable from L284 to L294 using L297
+        .catch java/lang/Throwable from L255 to L267 using L270
+        .catch java/lang/Throwable from L221 to L246 using L249
+        .catch java/lang/Throwable from L200 to L227 using L230
+        .catch java/lang/Throwable from L184 to L217 using L220
+        .catch java/lang/Throwable from L171 to L196 using L199
+        .catch java/lang/Throwable from L153 to L177 using L180
+        .catch java/lang/Throwable from L132 to L167 using L170
+        .catch java/lang/Throwable from L116 to L149 using L152
+        .catch java/lang/Throwable from L98 to L128 using L131
+        .catch java/lang/Throwable from L80 to L110 using L113
+        .catch java/lang/Throwable from L64 to L92 using L95
+        .catch java/lang/Throwable from L26 to L55 using L58
+        .catch java/lang/Throwable from L314 to L337 using L340
+L343:   if_icmpgt L354
+L346:   iconst_1
+L347:   putstatic Field oka a Z
+L350:   goto L354
+L353:   athrow
+L354:   getstatic Field ema j Lkh;
+L357:   astore_3
+L358:   getstatic Field fca a Ljava/applet/Applet;
+L361:   ifnull L368
+L364:   getstatic Field fca a Ljava/applet/Applet;
+L367:   astore_3
+L368:   getstatic Field vq v Ljava/lang/reflect/Method;
+L371:   astore 4
+L373:   aload 4
+L375:   ifnull L402
+        .catch java/lang/Throwable from L378 to L395 using L398
+L378:   aload 4
+L380:   aload_3
+L381:   iconst_1
+L382:   anewarray java/lang/Object
+L385:   dup
+L386:   iconst_0
+L387:   getstatic Field java/lang/Boolean TRUE Ljava/lang/Boolean;
+L390:   aastore
+L391:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L394:   pop
+L395:   goto L402
+L398:   pop
+L399:   goto L402
+L402:   bipush -121
+L404:   invokestatic Method nda e (B)V
+L407:   iconst_1
+L408:   invokestatic Method el a (Z)V
+L411:   aload_0
+L412:   bipush -50
+L414:   invokevirtual Method kh i (I)V
+L417:   aload_0
+L418:   bipush 85
+L420:   invokevirtual Method kh h (I)V
+L423:   iconst_4
+L424:   invokestatic Method rv c (I)Lnl;
+L427:   putstatic Field sv hb Lnl;
+L430:   iload 6
+L432:   ifeq L513
+L435:   getstatic Field sv hb Lnl;
+L438:   getstatic Field ke e J
+L441:   bipush 75
+L443:   invokevirtual Method nl a (JI)I
+L446:   putstatic Field bba Z I
+L449:   iconst_0
+L450:   goto L454
+L453:   athrow
+L454:   istore 5
+        .catch java/lang/Throwable from L456 to L468 using L471
+        .catch java/lang/Throwable from L402 to L450 using L453
+L456:   iload 6
+L458:   ifeq L475
+L461:   aload_0
+L462:   sipush -15337
+L465:   invokespecial Method kh f (I)V
+L468:   goto L472
+L471:   athrow
+L472:   iinc 5 1
+        .catch java/lang/Throwable from L475 to L498 using L501
+L475:   iload 5
+L477:   iconst_m1
+L478:   ixor
+L479:   getstatic Field bba Z I
+L482:   iconst_m1
+L483:   ixor
+L484:   if_icmpgt L461
+L487:   aload_0
+L488:   bipush -74
+L490:   invokespecial Method kh e (I)V
+L493:   iload 6
+L495:   ifne L472
+L498:   goto L502
+L501:   athrow
+L502:   getstatic Field oaa b Lvq;
+L505:   getstatic Field nla T Ljava/awt/Canvas;
+L508:   bipush 102
+L510:   invokestatic Method c a (Lvq;Ljava/lang/Object;B)V
+        .catch java/lang/Throwable from L513 to L534 using L537
+        .catch java/lang/ThreadDeath from L13 to L541 using L544
+        .catch java/lang/Throwable from L13 to L541 using L547
+        .catch [0] from L13 to L575 using L579
+        .catch java/lang/RuntimeException from L5 to L596 using L596
+L513:   getstatic Field tb c J
+L516:   lconst_0
+L517:   lcmp
+L518:   ifeq L435
+L521:   iconst_0
+L522:   invokestatic Method sj a (Z)J
+L525:   getstatic Field tb c J
+L528:   lcmp
+L529:   iload 6
+L531:   ifne L454
+L534:   goto L538
+L537:   athrow
+L538:   iflt L435
+L541:   goto L575
+L544:   astore_3
+L545:   aload_3
+L546:   athrow
+L547:   astore_3
+L548:   aload_3
+L549:   aload_0
+L550:   bipush 10
+L552:   invokevirtual Method kh a (I)Ljava/lang/String;
+L555:   bipush -117
+L557:   invokestatic Method hi a (Ljava/lang/Throwable;Ljava/lang/String;I)V
+L560:   aload_0
+L561:   getstatic Field kh lb [Ljava/lang/String;
+L564:   bipush 18
+L566:   aaload
+L567:   bipush 39
+L569:   invokevirtual Method kh a (Ljava/lang/String;B)V
+L572:   goto L575
+L575:   jsr L585
+L578:   return
+L579:   astore_1
+L580:   jsr L585
+L583:   aload_1
+L584:   athrow
+L585:   astore_2
+L586:   aload_0
+L587:   sipush 16529
+L590:   iconst_1
+L591:   invokespecial Method kh a (IZ)V
+L594:   ret 2
+L596:   astore_1
+L597:   aload_1
+L598:   new java/lang/StringBuffer
+L601:   dup
+L602:   getstatic Field kh lb [Ljava/lang/String;
+L605:   bipush 17
+L607:   aaload
+L608:   invokespecial Method java/lang/StringBuffer <init> (Ljava/lang/String;)V
+L611:   bipush 41
+L613:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L616:   invokevirtual Method java/lang/StringBuffer toString ()Ljava/lang/String;
+L619:   invokestatic Method hd a (Ljava/lang/Throwable;Ljava/lang/String;)Lfl;
+L622:   athrow
+L623:   
+    .end code
+.end method
+```
+</details>
+
+<details>
+    <summary>2011 Deob Bytecode</summary>
+
+```
+.method public final run : ()V
+    .code stack 6 locals 5
+L0:     getstatic Field GameStub anInt33 I
+L3:     iconst_1
+L4:     iadd
+L5:     putstatic Field GameStub anInt33 I
+L8:     getstatic Field SignLink aString3989 Ljava/lang/String;
+L11:    ifnull L150
+L14:    getstatic Field SignLink aString3989 Ljava/lang/String;
+L17:    invokevirtual Method java/lang/String toLowerCase ()Ljava/lang/String;
+L20:    astore_1
+L21:    aload_1
+L22:    ldc "sun"
+L24:    invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L27:    iconst_m1
+L28:    ixor
+L29:    ifne L42
+L32:    aload_1
+L33:    ldc "apple"
+L35:    invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L38:    iconst_m1
+L39:    if_icmpeq L104
+L42:    getstatic Field SignLink aString3995 Ljava/lang/String;
+L45:    astore_2
+L46:    aload_2
+L47:    ldc "1.1"
+L49:    invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L52:    ifne L82
+L55:    aload_2
+L56:    ldc "1.1."
+L58:    invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L61:    ifne L82
+L64:    aload_2
+L65:    ldc "1.2"
+L67:    invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L70:    ifne L82
+L73:    aload_2
+L74:    ldc "1.2."
+L76:    invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L79:    ifeq L101
+L82:    aload_0
+L83:    ldc "wrongjava"
+L85:    bipush 39
+L87:    invokevirtual Method GameStub method90 (Ljava/lang/String;B)V
+L90:    aload_0
+L91:    sipush 16529
+L94:    iconst_1
+L95:    invokespecial Method GameStub method84 (IZ)V
+L98:    goto L443
+L101:   goto L150
+L104:   aload_1
+L105:   ldc "ibm"
+L107:   invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L110:   iconst_m1
+L111:   if_icmpeq L150
+L114:   getstatic Field SignLink aString3995 Ljava/lang/String;
+L117:   ifnull L131
+L120:   getstatic Field SignLink aString3995 Ljava/lang/String;
+L123:   ldc "1.4.2"
+L125:   invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L128:   ifeq L150
+L131:   aload_0
+L132:   ldc "wrongjava"
+L134:   bipush 39
+L136:   invokevirtual Method GameStub method90 (Ljava/lang/String;B)V
+L139:   aload_0
+L140:   sipush 16529
+L143:   iconst_1
+L144:   invokespecial Method GameStub method84 (IZ)V
+L147:   goto L443
+L150:   getstatic Field SignLink aString3995 Ljava/lang/String;
+L153:   ifnull L238
+L156:   getstatic Field SignLink aString3995 Ljava/lang/String;
+L159:   ldc "1."
+L161:   invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L164:   ifeq L238
+L167:   iconst_2
+L168:   istore_1
+L169:   iconst_0
+L170:   istore_2
+L171:   iload_1
+L172:   iconst_m1
+L173:   ixor
+L174:   getstatic Field SignLink aString3995 Ljava/lang/String;
+L177:   invokevirtual Method java/lang/String length ()I
+L180:   iconst_m1
+L181:   ixor
+L182:   if_icmple L226
+L185:   getstatic Field SignLink aString3995 Ljava/lang/String;
+L188:   iload_1
+L189:   invokevirtual Method java/lang/String charAt (I)C
+L192:   istore_3
+L193:   iload_3
+L194:   iconst_m1
+L195:   ixor
+L196:   bipush -49
+L198:   if_icmpgt L226
+L201:   iload_3
+L202:   bipush 57
+L204:   if_icmple L210
+L207:   goto L226
+L210:   iinc 1 1
+L213:   iload_3
+L214:   bipush 48
+L216:   iload_2
+L217:   bipush 10
+L219:   imul
+L220:   isub
+L221:   isub
+L222:   istore_2
+L223:   goto L171
+L226:   iload_2
+L227:   iconst_m1
+L228:   ixor
+L229:   bipush -6
+L231:   if_icmpgt L238
+L234:   iconst_1
+L235:   putstatic Field Class250 aBoolean3175 Z
+L238:   getstatic Field Class82 aGameStub1123 LGameStub;
+L241:   astore_1
+L242:   getstatic Field Class96 anApplet1270 Ljava/applet/Applet;
+L245:   ifnull L252
+L248:   getstatic Field Class96 anApplet1270 Ljava/applet/Applet;
+L251:   astore_1
+L252:   getstatic Field SignLink aMethod4000 Ljava/lang/reflect/Method;
+L255:   astore_2
+L256:   aload_2
+L257:   ifnull L280
+        .catch java/lang/Throwable from L260 to L276 using L279
+        .catch java/lang/Throwable from L8 to L90 using L398
+        .catch java/lang/Throwable from L101 to L139 using L398
+        .catch java/lang/Throwable from L150 to L387 using L398
+        .catch [0] from L8 to L90 using L430
+        .catch [0] from L101 to L139 using L430
+        .catch [0] from L150 to L387 using L430
+L260:   aload_2
+L261:   aload_1
+L262:   iconst_1
+L263:   anewarray java/lang/Object
+L266:   dup
+L267:   iconst_0
+L268:   getstatic Field java/lang/Boolean TRUE Ljava/lang/Boolean;
+L271:   aastore
+L272:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L275:   pop
+L276:   goto L280
+L279:   astore_3
+L280:   bipush -121
+L282:   invokestatic Method Animable_Sub3 method918 (B)V
+L285:   iconst_1
+L286:   invokestatic Method Class79 method788 (Z)V
+L289:   aload_0
+L290:   bipush -50
+L292:   invokevirtual Method GameStub method93 (I)V
+L295:   aload_0
+L296:   bipush 85
+L298:   invokevirtual Method GameStub method99 (I)V
+L301:   iconst_4
+L302:   invokestatic Method Class300 method3498 (I)LClass234;
+L305:   putstatic Field Animable_Sub3_Sub1 aClass234_11017 LClass234;
+L308:   getstatic Field Class321 aLong4068 J
+L311:   lconst_0
+L312:   lcmp
+L313:   ifeq L327
+L316:   iconst_0
+L317:   invokestatic Method Class313 method3650 (Z)J
+L320:   getstatic Field Class321 aLong4068 J
+L323:   lcmp
+L324:   ifge L387
+L327:   getstatic Field Animable_Sub3_Sub1 aClass234_11017 LClass234;
+L330:   getstatic Field Class171 aLong2071 J
+L333:   bipush 75
+L335:   invokevirtual Method Class234 method2147 (JI)I
+L338:   putstatic Field Class22 anInt431 I
+L341:   iconst_0
+L342:   istore_3
+L343:   iload_3
+L344:   iconst_m1
+L345:   ixor
+L346:   getstatic Field Class22 anInt431 I
+L349:   iconst_m1
+L350:   ixor
+L351:   if_icmple L367
+L354:   aload_0
+L355:   sipush -15337
+L358:   invokespecial Method GameStub method98 (I)V
+L361:   iinc 3 1
+L364:   goto L343
+L367:   aload_0
+L368:   bipush -74
+L370:   invokespecial Method GameStub method91 (I)V
+L373:   getstatic Field Class240 aSignLink2946 LSignLink;
+L376:   getstatic Field Node_Sub38_Sub20 aCanvas10309 Ljava/awt/Canvas;
+L379:   bipush 102
+L381:   invokestatic Method ObjectDefinition method3049 (LSignLink;Ljava/lang/Object;B)V
+L384:   goto L308
+L387:   aload_0
+L388:   sipush 16529
+L391:   iconst_1
+L392:   invokespecial Method GameStub method84 (IZ)V
+L395:   goto L443
+        .catch [0] from L398 to L419 using L430
+L398:   astore_1
+L399:   aload_1
+L400:   aload_0
+L401:   bipush 10
+L403:   invokevirtual Method GameStub method100 (I)Ljava/lang/String;
+L406:   bipush -117
+L408:   invokestatic Method ClanChat method507 (Ljava/lang/Throwable;Ljava/lang/String;I)V
+L411:   aload_0
+L412:   ldc "crash"
+L414:   bipush 39
+L416:   invokevirtual Method GameStub method90 (Ljava/lang/String;B)V
+L419:   aload_0
+L420:   sipush 16529
+L423:   iconst_1
+L424:   invokespecial Method GameStub method84 (IZ)V
+L427:   goto L443
+        .catch [0] from L430 to L432 using L430
+L430:   astore 4
+L432:   aload_0
+L433:   sipush 16529
+L436:   iconst_1
+L437:   invokespecial Method GameStub method84 (IZ)V
+L440:   aload 4
+L442:   athrow
+L443:   return
+L444:   
+        .linenumbertable
+            L0 320
+            L8 323
+            L14 324
+            L21 325
+            L42 326
+            L46 327
+            L82 328
+            L90 379
+            L101 331
+            L131 332
+            L139 379
+            L150 336
+            L167 337
+            L169 338
+            L171 339
+            L185 340
+            L193 341
+            L207 342
+            L210 344
+            L213 345
+            L223 346
+            L226 347
+            L234 348
+            L238 351
+            L242 352
+            L248 353
+            L252 355
+            L256 356
+            L260 358
+            L276 361
+            L279 359
+            L280 363
+            L285 364
+            L289 365
+            L295 366
+            L301 367
+            L308 368
+            L327 369
+            L341 370
+            L354 371
+            L361 370
+            L367 372
+            L373 373
+            L387 379
+            L395 380
+            L398 375
+            L399 376
+            L411 377
+            L419 379
+            L427 380
+            L430 379
+            L440 380
+            L443 382
+        .end linenumbertable
+    .end code
+.end method
+```
+</details>
+
+<details>
+    <summary>OpenRS2 Deob Bytecode</summary>
+
+```
+.method public final run : ()V
+    .code stack 6 locals 6
+L0:     getstatic Field Static695 aString175 Ljava/lang/String;
+L3:     ifnull L164
+L6:     getstatic Field Static695 aString175 Ljava/lang/String;
+L9:     invokevirtual Method java/lang/String toLowerCase ()Ljava/lang/String;
+L12:    astore_3
+L13:    aload_3
+L14:    ldc_w "sun"
+L17:    invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L20:    iconst_m1
+L21:    ixor
+L22:    ifne L40
+L25:    aload_3
+L26:    ldc_w "apple"
+L29:    invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L32:    iconst_m1
+L33:    if_icmpeq L112
+L36:    goto L40
+L39:    athrow
+L40:    getstatic Field Static695 aString176 Ljava/lang/String;
+L43:    astore 4
+L45:    aload 4
+L47:    ldc_w "1.1"
+L50:    invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L53:    ifne L101
+L56:    aload 4
+L58:    ldc_w "1.1."
+L61:    invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L64:    ifne L101
+L67:    goto L71
+L70:    athrow
+L71:    aload 4
+L73:    ldc_w "1.2"
+L76:    invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L79:    ifne L101
+L82:    goto L86
+L85:    athrow
+L86:    aload 4
+L88:    ldc_w "1.2."
+L91:    invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L94:    ifeq L164
+L97:    goto L101
+L100:   athrow
+L101:   aload_0
+L102:   ldc_w "wrongjava"
+L105:   invokevirtual Method Applet_Sub1 method1638 (Ljava/lang/String;)V
+L108:   goto L458
+L111:   athrow
+L112:   aload_3
+L113:   ldc_w "ibm"
+L116:   invokevirtual Method java/lang/String indexOf (Ljava/lang/String;)I
+L119:   iconst_m1
+L120:   if_icmpeq L164
+L123:   goto L127
+L126:   athrow
+L127:   getstatic Field Static695 aString176 Ljava/lang/String;
+L130:   ifnull L153
+L133:   goto L137
+L136:   athrow
+L137:   getstatic Field Static695 aString176 Ljava/lang/String;
+L140:   ldc_w "1.4.2"
+L143:   invokevirtual Method java/lang/String equals (Ljava/lang/Object;)Z
+L146:   ifeq L164
+L149:   goto L153
+L152:   athrow
+L153:   aload_0
+L154:   ldc_w "wrongjava"
+L157:   invokevirtual Method Applet_Sub1 method1638 (Ljava/lang/String;)V
+L160:   goto L458
+L163:   athrow
+L164:   getstatic Field Static695 aString176 Ljava/lang/String;
+L167:   ifnull L282
+L170:   goto L174
+L173:   athrow
+L174:   getstatic Field Static695 aString176 Ljava/lang/String;
+L177:   ldc_w "1."
+L180:   invokevirtual Method java/lang/String startsWith (Ljava/lang/String;)Z
+L183:   ifeq L282
+L186:   goto L190
+L189:   athrow
+L190:   iconst_2
+L191:   istore_3
+L192:   iconst_0
+L193:   istore 4
+L195:   goto L247
+L198:   getstatic Field Static695 aString176 Ljava/lang/String;
+L201:   iload_3
+L202:   invokevirtual Method java/lang/String charAt (I)C
+L205:   goto L209
+L208:   athrow
+L209:   istore 5
+L211:   iload 5
+L213:   iconst_m1
+L214:   ixor
+L215:   bipush -49
+L217:   if_icmpgt L261
+L220:   iload 5
+L222:   bipush 57
+L224:   if_icmple L231
+L227:   goto L261
+L230:   athrow
+L231:   iinc 3 1
+L234:   iload 5
+L236:   bipush 48
+L238:   iload 4
+L240:   bipush 10
+L242:   imul
+L243:   isub
+L244:   isub
+L245:   istore 4
+L247:   iload_3
+L248:   iconst_m1
+L249:   ixor
+L250:   getstatic Field Static695 aString176 Ljava/lang/String;
+L253:   invokevirtual Method java/lang/String length ()I
+L256:   iconst_m1
+L257:   ixor
+L258:   if_icmpgt L198
+L261:   iload 4
+L263:   iconst_m1
+L264:   ixor
+L265:   goto L269
+L268:   athrow
+L269:   bipush -6
+        .catch java/lang/Throwable from L271 to L278 using L281
+        .catch java/lang/Throwable from L222 to L230 using L230
+        .catch java/lang/Throwable from L195 to L205 using L208
+        .catch java/lang/Throwable from L164 to L186 using L189
+        .catch java/lang/Throwable from L153 to L170 using L173
+        .catch java/lang/Throwable from L140 to L163 using L163
+        .catch java/lang/Throwable from L127 to L149 using L152
+        .catch java/lang/Throwable from L112 to L133 using L136
+        .catch java/lang/Throwable from L101 to L123 using L126
+        .catch java/lang/Throwable from L88 to L111 using L111
+        .catch java/lang/Throwable from L73 to L97 using L100
+        .catch java/lang/Throwable from L58 to L82 using L85
+        .catch java/lang/Throwable from L45 to L67 using L70
+        .catch java/lang/Throwable from L13 to L36 using L39
+        .catch java/lang/Throwable from L247 to L265 using L268
+L271:   if_icmpgt L282
+L274:   iconst_1
+L275:   putstatic Field Static468 aBoolean531 Z
+L278:   goto L282
+L281:   athrow
+L282:   getstatic Field Static151 anApplet_Sub1_1 LApplet_Sub1;
+L285:   astore_3
+L286:   getstatic Field Static168 anApplet1 Ljava/applet/Applet;
+L289:   ifnull L296
+L292:   getstatic Field Static168 anApplet1 Ljava/applet/Applet;
+L295:   astore_3
+L296:   getstatic Field Static695 aMethod1 Ljava/lang/reflect/Method;
+L299:   astore 4
+L301:   aload 4
+L303:   ifnull L327
+        .catch java/lang/Throwable from L306 to L323 using L326
+L306:   aload 4
+L308:   aload_3
+L309:   iconst_1
+L310:   anewarray java/lang/Object
+L313:   dup
+L314:   iconst_0
+L315:   getstatic Field java/lang/Boolean TRUE Ljava/lang/Boolean;
+L318:   aastore
+L319:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L322:   pop
+L323:   goto L327
+L326:   pop
+L327:   invokestatic Method Static423 method7866 ()V
+L330:   invokestatic Method Static150 method2429 ()V
+L333:   aload_0
+L334:   invokevirtual Method Applet_Sub1 method1641 ()V
+L337:   aload_0
+L338:   invokevirtual Method Applet_Sub1 method1647 ()V
+L341:   invokestatic Method Static575 method7557 ()LClass27;
+L344:   putstatic Field Static606 aClass27_1 LClass27;
+L347:   goto L414
+L350:   getstatic Field Static606 aClass27_1 LClass27;
+L353:   getstatic Field Static329 aLong164 J
+L356:   invokevirtual Method Class27 method5605 (J)I
+L359:   putstatic Field Static33 anInt779 I
+L362:   iconst_0
+L363:   goto L367
+L366:   athrow
+L367:   istore 5
+        .catch java/lang/Throwable from L369 to L376 using L379
+        .catch java/lang/Throwable from L327 to L363 using L366
+L369:   goto L383
+L372:   aload_0
+L373:   invokespecial Method Applet_Sub1 method1646 ()V
+L376:   goto L380
+L379:   athrow
+L380:   iinc 5 1
+        .catch java/lang/Throwable from L383 to L399 using L402
+L383:   iload 5
+L385:   iconst_m1
+L386:   ixor
+L387:   getstatic Field Static33 anInt779 I
+L390:   iconst_m1
+L391:   ixor
+L392:   if_icmpgt L372
+L395:   aload_0
+L396:   invokespecial Method Applet_Sub1 method1639 ()V
+L399:   goto L403
+L402:   athrow
+L403:   getstatic Field Static451 aClass392_6 LClass392;
+L406:   getstatic Field Static439 aCanvas7 Ljava/awt/Canvas;
+L409:   bipush 102
+L411:   invokestatic Method Static62 method1312 (LClass392;Ljava/lang/Object;B)V
+        .catch java/lang/Throwable from L414 to L429 using L432
+        .catch java/lang/ThreadDeath from L0 to L436 using L439
+        .catch java/lang/Throwable from L0 to L436 using L442
+        .catch [0] from L0 to L458 using L463
+L414:   getstatic Field Static610 aLong278 J
+L417:   lconst_0
+L418:   lcmp
+L419:   ifeq L350
+L422:   invokestatic Method Static594 method7722 ()J
+L425:   getstatic Field Static610 aLong278 J
+L428:   lcmp
+L429:   goto L433
+L432:   athrow
+L433:   iflt L350
+L436:   goto L458
+L439:   astore_3
+L440:   aload_3
+L441:   athrow
+L442:   astore_3
+L443:   aload_3
+L444:   aload_0
+L445:   invokevirtual Method Applet_Sub1 method1648 ()Ljava/lang/String;
+L448:   invokestatic Method Static242 method3496 (Ljava/lang/Throwable;Ljava/lang/String;)V
+L451:   aload_0
+L452:   ldc_w "crash"
+L455:   invokevirtual Method Applet_Sub1 method1638 (Ljava/lang/String;)V
+L458:   aconst_null
+L459:   goto L470
+L462:   return
+L463:   astore_1
+L464:   aconst_null
+L465:   goto L479
+L468:   aload_1
+L469:   athrow
+L470:   astore_2
+L471:   aload_0
+L472:   iconst_1
+L473:   invokespecial Method Applet_Sub1 method1632 (Z)V
+L476:   goto L462
+L479:   astore_2
+L480:   aload_0
+L481:   iconst_1
+L482:   invokespecial Method Applet_Sub1 method1632 (Z)V
+L485:   goto L468
+L488:   
+        .attribute OriginalPcTable b'\x00\xD8\x00\x00\x00\x06\x00\x03\x00\x07\x00\x06\x00\x08\x00\x09\x00\x09\x00\x0C\x00\x0A\x00\x0D\x00\x0B\x00\x11\x00\x0F\x00\x14\x00\x10\x00\x15\x00\x11\x00\x16\x00\x12\x00\x19\x00\x13\x00\x1D\x00\x17\x00\x20\x00\x18\x00\x21\x00\x19\x00\x24\x00\x1A\x00\x27\x00\x1B\x00\x28\x00\x1C\x00\x2B\x00\x1D\x00\x2D\x00\x1E\x00\x32\x00\x22\x00\x35\x00\x23\x00\x38\x00\x24\x00\x3D\x00\x28\x00\x40\x00\x29\x00\x43\x00\x2A\x00\x46\x00\x2B\x00\x47\x00\x2C\x00\x4C\x00\x30\x00\x4F\x00\x31\x00\x52\x00\x32\x00\x55\x00\x33\x00\x56\x00\x34\x00\x5B\x00\x38\x00\x5E\x00\x39\x00\x61\x00\x3A\x00\x64\x00\x3B\x00\x65\x00\x3C\x00\x69\x00\x41\x00\x6C\x00\x43\x00\x6F\x00\x45\x00\x70\x00\x46\x00\x74\x00\x4A\x00\x77\x00\x4B\x00\x78\x00\x4C\x00\x7B\x00\x4D\x00\x7E\x00\x4E\x00\x7F\x00\x4F\x00\x82\x00\x50\x00\x85\x00\x51\x00\x88\x00\x52\x00\x89\x00\x53\x00\x8F\x00\x57\x00\x92\x00\x58\x00\x95\x00\x59\x00\x98\x00\x5A\x00\x99\x00\x5B\x00\x9D\x00\x60\x00\xA0\x00\x62\x00\xA3\x00\x64\x00\xA4\x00\x65\x00\xA7\x00\x66\x00\xAA\x00\x67\x00\xAD\x00\x68\x00\xAE\x00\x69\x00\xB4\x00\x6D\x00\xB7\x00\x6E\x00\xBA\x00\x6F\x00\xBD\x00\x70\x00\xBE\x00\x71\x00\xBF\x00\x72\x00\xC0\x00\x73\x00\xC1\x00\x74\x00\xC3\x00\x76\x00\xC6\x00\x77\x00\xC9\x00\x78\x00\xCA\x00\x79\x00\xCD\x00\x7A\x00\xD0\x00\x7B\x00\xD1\x00\x7C\x00\xD3\x00\x7D\x00\xD5\x00\x7E\x00\xD6\x00\x7F\x00\xD7\x00\x80\x00\xD9\x00\x81\x00\xDC\x00\x82\x00\xDE\x00\x83\x00\xE0\x00\x84\x00\xE3\x00\x86\x00\xE6\x00\x88\x00\xE7\x00\x89\x00\xEA\x00\x8A\x00\xEC\x00\x8B\x00\xEE\x00\x8C\x00\xF0\x00\x8D\x00\xF2\x00\x8E\x00\xF3\x00\x8F\x00\xF4\x00\x90\x00\xF5\x00\x91\x00\xF7\x00\x92\x00\xF8\x00\x93\x00\xF9\x00\x94\x00\xFA\x00\x95\x00\xFD\x00\x96\x01\x00\x00\x97\x01\x01\x00\x98\x01\x02\x00\x99\x01\x05\x00\x9A\x01\x07\x00\x9B\x01\x08\x00\x9C\x01\x09\x00\x9F\x01\x0C\x00\xA0\x01\x0D\x00\xA1\x01\x0F\x00\xA2\x01\x12\x00\xA3\x01\x13\x00\xA4\x01\x16\x00\xA5\x01\x19\x00\xA6\x01\x1A\x00\xA7\x01\x1D\x00\xA8\x01\x1E\x00\xA9\x01\x21\x00\xAA\x01\x24\x00\xAB\x01\x27\x00\xAC\x01\x28\x00\xAD\x01\x2B\x00\xAE\x01\x2D\x00\xAF\x01\x2F\x00\xB0\x01\x32\x00\xB1\x01\x34\x00\xB2\x01\x35\x00\xB3\x01\x36\x00\xB4\x01\x39\x00\xB5\x01\x3A\x00\xB6\x01\x3B\x00\xB7\x01\x3E\x00\xB8\x01\x3F\x00\xB9\x01\x42\x00\xBA\x01\x43\x00\xBB\x01\x46\x00\xBC\x01\x47\x00\xBF\x01\x4A\x00\xC1\x01\x4D\x00\xC2\x01\x4E\x00\xC4\x01\x51\x00\xC5\x01\x52\x00\xC7\x01\x55\x00\xC9\x01\x58\x00\xCA\x01\x5B\x00\xCC\x01\x5E\x00\xCD\x01\x61\x00\xCE\x01\x64\x00\xD0\x01\x67\x00\xD1\x01\x6A\x00\xD2\x01\x6B\x00\xD3\x01\x6E\x00\xD4\x01\x6F\x00\xD5\x01\x71\x00\xD7\x01\x74\x00\xD8\x01\x75\x00\xDA\x01\x78\x00\xDB\x01\x7B\x00\xDC\x01\x7C\x00\xDD\x01\x7F\x00\xDE\x01\x81\x00\xDF\x01\x82\x00\xE0\x01\x83\x00\xE1\x01\x86\x00\xE2\x01\x87\x00\xE3\x01\x88\x00\xE4\x01\x8B\x00\xE5\x01\x8C\x00\xE7\x01\x8F\x00\xEA\x01\x92\x00\xEB\x01\x93\x00\xEC\x01\x96\x00\xED\x01\x99\x00\xEE\x01\x9B\x00\xEF\x01\x9E\x00\xF0\x01\xA1\x00\xF1\x01\xA2\x00\xF2\x01\xA3\x00\xF3\x01\xA6\x00\xF5\x01\xA9\x00\xF6\x01\xAC\x00\xF7\x01\xAD\x00\xFA\x01\xB0\x00\xFB\x01\xB1\x00\xFC\x01\xB4\x00\xFD\x01\xB7\x00\xFE\x01\xB8\x00\xFF\x01\xB9\x01\x00\x01\xBA\x01\x01\x01\xBB\x01\x02\x01\xBC\x01\x03\x01\xBD\x01\x05\x01\xC0\x01\x07\x01\xC3\x01\x08\x01\xC7\x01\x0D\x01\xCA\x01\x0F\x01\xCB\x01\x10\x01\xCE\x01\x11\x01\xCF\x01\x12\x01\xD0\x01\x13\x01\xD1\x01\x14\x01\xD4\x01\x15\x01\xD5\x01\x16\x01\xD6\x01\x24\x01\xD7\x01\x25\x01\xD8\x01\x27\x01\xD9\x01\x28\x01\xDC\x01\x29\x01\xDF\x01\x2A\x01\xE0\x01\x2B\x01\xE1\x01\x2D\x01\xE2\x01\x2E\x01\xE5\x01\x2F\x00\x00'
+    .end code
+    .runtime invisible annotations
+        .annotation Lorg/openrs2/deob/annotation/OriginalMember;
+            owner = string "client!kh"
+            name = string run
+            descriptor = string ()V
+        .end annotation
+        .annotation Ljava/lang/Override;
+        .end annotation
+    .end runtime
+.end method
+```
+</details>
+
 # Class114_Sub3
 
 <details>
