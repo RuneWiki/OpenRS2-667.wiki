@@ -2,7 +2,7 @@
 
 Obfuscated client has 896 classes and 10158 methods.
 
-234 methods failed to decompile - that makes it **97.7% decompiled!**
+210 methods failed to decompile - that makes it **97.9% decompiled!**
 
 # Applet_Sub1
 
