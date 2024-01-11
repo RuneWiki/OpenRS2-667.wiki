@@ -6,12 +6,19 @@ Obfuscated client has 896 classes and 10158 methods.
 
 # Applet_Sub1
 
+<details>
+    <summary>Fernflower Log</summary>
+
 ```
 02:03:33.277 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:03:33.336 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method run ()V couldn't be decompiled.
 ```
+</details>
 
 # Class114_Sub3
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:41.557 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -85,8 +92,12 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:42.111 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:03:42.111 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method p (IILClass178;LClass178;III)V couldn't be decompiled.
 ```
+</details>
 
 # Class14
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:42.620 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -94,22 +105,34 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:42.700 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8831 ([LClass23;IILjava/lang/String;ILClass1;I[I)V
 02:03:42.791 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8838 (ILjava/lang/String;)V couldn't be decompiled.
 ```
+</details>
 
 # Class148
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:42.994 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:03:42.994 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method3166 (LClass19;)V couldn't be decompiled.
 ```
+</details>
 
 # Class174
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:44.407 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:03:44.408 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method run ()V couldn't be decompiled.
 ```
+</details>
 
 # Class178_Sub3
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:46.539 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
@@ -131,20 +154,32 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:46.745 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:03:46.894 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7173 (IIZLClass401;LClass221;[I[I[I[II)V couldn't be decompiled.
 ```
+</details>
 
 # Class183
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:46.936 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method4098 (I[I)V couldn't be decompiled.
 ```
+</details>
 
 # Class19_Sub1
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:47.559 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8029 (Ljava/awt/Canvas;II)V couldn't be decompiled.
 ```
+</details>
 
 # Class19_Sub1_Sub2
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:47.810 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -152,8 +187,12 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:47.835 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:03:47.835 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method <init> (Ljaggl/OpenGL;Ljava/awt/Canvas;JLInterface4;LClass332;I)V couldn't be decompiled.
 ```
+</details>
 
 # Class19_Sub2
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:48.068 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
@@ -221,8 +260,12 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:48.495 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8029 (Ljava/awt/Canvas;II)V couldn't be decompiled.
 02:03:48.508 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8028 (LClass232;)V couldn't be decompiled.
 ```
+</details>
 
 # Class19_Sub3
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:48.529 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -231,14 +274,22 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:48.569 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8029 (Ljava/awt/Canvas;II)V couldn't be decompiled.
 02:03:48.753 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7004 ()I couldn't be decompiled.
 ```
+</details>
 
 # Class23_Sub1
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:58.497 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8207 (FFFFFFII)V couldn't be decompiled.
 ```
+</details>
 
 # Class23_Sub1_Sub1
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:58.536 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method <init> (LClass19_Sub2;[IIIIIZ)V couldn't be decompiled.
@@ -273,8 +324,12 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:59.074 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:03:59.110 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8215 (IIIIIIII)V couldn't be decompiled.
 ```
+</details>
 
 # Class23_Sub1_Sub3
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:59.116 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -293,8 +348,12 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:59.394 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:03:59.441 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8197 (IIIIIII)V couldn't be decompiled.
 ```
+</details>
 
 # Class245
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:59.623 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -303,15 +362,23 @@ Obfuscated client has 896 classes and 10158 methods.
 02:03:59.638 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:03:59.638 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method5568 (II[B)V couldn't be decompiled.
 ```
+</details>
 
 # Class255
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:03:59.677 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:03:59.685 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method <init> ([BLClass2_Sub44;)V couldn't be decompiled.
 ```
+</details>
 
 # Class297
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:01.124 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -321,63 +388,99 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:01.135 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:01.135 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6634 (ZLClass265;)V couldn't be decompiled.
 ```
+</details>
 
 # Class2_Sub34
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:04.135 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:04.138 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method5109 (LClass2_Sub21;)V couldn't be decompiled.
 ```
+</details>
 
 # Class2_Sub43
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:04.320 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:04.346 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method <init> (ZLClass392;)V couldn't be decompiled.
 ```
+</details>
 
 # Class302
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:05.340 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:05.341 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6768 (LClass2_Sub21;[B)V couldn't be decompiled.
 ```
+</details>
 
 # Class318
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:07.642 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:07.642 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Inconsistency found while splitting protected range
 02:04:07.670 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7217 (LClass232;ILClass19_Sub1;)V couldn't be decompiled.
 ```
+</details>
 
 # Class329
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:07.917 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7548 (LClass19;Ljava/awt/Font;Ljava/awt/FontMetrics;CIZ)V couldn't be decompiled.
 ```
+</details>
 
 # Class364
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:08.309 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:08.311 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8356 ()Z couldn't be decompiled.
 ```
+</details>
 
 # Class366
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:08.331 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:08.338 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method run ()V couldn't be decompiled.
 ```
+</details>
 
 # Class376
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:08.469 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8472 (Z)V couldn't be decompiled.
 ```
+</details>
 
 # Class383
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:08.601 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8747 ([Ljava/lang/String;[II[LClass23;Ljava/lang/String;)I couldn't be decompiled.
@@ -385,8 +488,12 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:08.614 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8749 (I[LClass23;Ljava/lang/String;)I couldn't be decompiled.
 02:04:08.624 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8750 (Ljava/lang/String;[LClass23;I)Ljava/lang/String; couldn't be decompiled.
 ```
+</details>
 
 # Class392
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:08.984 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
@@ -394,35 +501,55 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:08.988 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:09.060 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method run ()V couldn't be decompiled.
 ```
+</details>
 
 # Class42
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:09.524 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:09.568 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1080 (LClass19_Sub3;LClass232;I)V couldn't be decompiled.
 ```
+</details>
 
 # Class46
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:09.657 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:09.657 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1103 ()V couldn't be decompiled.
 ```
+</details>
 
 # Class47_Sub1
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:09.713 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:09.725 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6658 (II)LClass2_Sub2_Sub17; couldn't be decompiled.
 ```
+</details>
 
 # Class56
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:10.342 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method3594 ()V couldn't be decompiled.
 ```
+</details>
 
 # Class9
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:12.910 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method126 (I)[B couldn't be decompiled.
@@ -431,127 +558,199 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:12.917 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:12.917 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method128 ([BIIZ)Z couldn't be decompiled.
 ```
+</details>
 
 # Static104
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:13.214 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:13.216 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method2026 (LClass8_Sub2_Sub1;Z)Z couldn't be decompiled.
 ```
+</details>
 
 # Static143
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:13.470 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method2370 (I)Z couldn't be decompiled.
 02:04:13.488 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method2375 (II)V couldn't be decompiled.
 02:04:13.489 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method2376 (LClass19;[III[I[I)V couldn't be decompiled.
 ```
+</details>
 
 # Static169
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:15.009 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Irreducible statement cannot be decomposed!
 02:04:15.009 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method2632 ()LClass13; couldn't be decompiled.
 ```
+</details>
 
 # Static170
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:15.027 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:15.029 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method2634 ([B)LClass23; couldn't be decompiled.
 ```
+</details>
 
 # Static178
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:15.161 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:15.161 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Inconsistency found while splitting protected range
 02:04:15.162 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6697 (LClass2_Sub21;)V couldn't be decompiled.
 ```
+</details>
 
 # Static21
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:15.654 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:15.656 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8050 (LClass19;IIIIZZ)V couldn't be decompiled.
 ```
+</details>
 
 # Static233
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:15.921 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:16.183 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method3381 (IZZLjava/lang/String;)V couldn't be decompiled.
 ```
+</details>
 
 # Static234
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:16.213 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:16.216 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method3392 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static238
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:16.276 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method3451 (LClass153;)Z couldn't be decompiled.
 ```
+</details>
 
 # Static242
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:16.340 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Irreducible statement cannot be decomposed!
 02:04:16.341 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method3496 (Ljava/lang/Throwable;Ljava/lang/String;)V couldn't be decompiled.
 ```
+</details>
 
 # Static287
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:17.359 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:17.368 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:17.368 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method4100 (IIII[[[B[I[I[I[I[IIBIIZIIZ)V couldn't be decompiled.
 ```
+</details>
 
 # Static292
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:17.536 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method4189 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static319
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:22.175 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:22.175 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method4575 (Z)V couldn't be decompiled.
 ```
+</details>
 
 # Static320
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:22.202 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Irreducible statement cannot be decomposed!
 02:04:22.202 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method4585 (J)V couldn't be decompiled.
 ```
+</details>
 
 # Static328
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:22.361 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:22.361 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method4631 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static330
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:22.392 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method4866 (Ljagdx/D3DPRESENT_PARAMETERS;ILjagdx/IDirect3D;II)Z couldn't be decompiled.
 ```
+</details>
 
 # Static363
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:22.784 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:22.822 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method9189 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static368
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:22.883 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
@@ -559,42 +758,66 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:22.885 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:22.885 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6242 (II)I couldn't be decompiled.
 ```
+</details>
 
 # Static369
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:22.924 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:22.980 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method5260 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static424
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:23.825 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Irreducible statement cannot be decomposed!
 02:04:23.825 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method5764 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static435
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:23.896 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method5824 (ILjava/lang/String;)Z couldn't be decompiled.
 ```
+</details>
 
 # Static438
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:23.918 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Irreducible statement cannot be decomposed!
 02:04:23.918 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method5602 ()LClass22; couldn't be decompiled.
 ```
+</details>
 
 # Static442
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:24.234 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:24.247 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method5922 (LClass2_Sub21_Sub2;)V couldn't be decompiled.
 ```
+</details>
 
 # Static477
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:24.788 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -621,101 +844,161 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:27.785 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6433 (Ljava/lang/String;I)V couldn't be decompiled.
 02:04:27.791 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6436 (LClass244;II)V couldn't be decompiled.
 ```
+</details>
 
 # Static485
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:27.853 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6475 (LClass2_Sub21;LClass392;I)V couldn't be decompiled.
 ```
+</details>
 
 # Static493
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:28.168 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:28.169 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6532 (I)LClass2_Sub2_Sub10; couldn't be decompiled.
 ```
+</details>
 
 # Static522
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:28.728 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:29.009 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6830 (Z[[[BIBIIZ)V couldn't be decompiled.
 ```
+</details>
 
 # Static524
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:29.021 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6838 ()I couldn't be decompiled.
 ```
+</details>
 
 # Static528
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:29.114 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:29.134 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method3448 ()I couldn't be decompiled.
 ```
+</details>
 
 # Static542
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:29.270 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:29.270 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7196 (LClass244;III)LClass2_Sub2_Sub10; couldn't be decompiled.
 ```
+</details>
 
 # Static581
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:29.793 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:29.794 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7618 ()Z couldn't be decompiled.
 ```
+</details>
 
 # Static601
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:29.992 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7814 (ILjava/lang/String;ZI)V couldn't be decompiled.
 ```
+</details>
 
 # Static62
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:31.337 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:31.337 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1312 (LClass392;Ljava/lang/Object;B)V couldn't be decompiled.
 ```
+</details>
 
 # Static644
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:31.598 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8401 (LClass392;IILjava/awt/Component;)LClass56; couldn't be decompiled.
 ```
+</details>
 
 # Static652
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:32.056 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:32.056 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8460 (II)V couldn't be decompiled.
 ```
+</details>
 
 # Static655
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:32.078 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:32.078 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8498 (Ljava/lang/String;ILjava/lang/String;)Ljava/io/File; couldn't be decompiled.
 ```
+</details>
 
 # Static674
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:32.376 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:32.411 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8710 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static700
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:32.708 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method9035 (LClass19;Ljava/lang/String;ZLClass383;LClass14;)V couldn't be decompiled.
 ```
+</details>
 
 # Static715
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:32.838 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
@@ -724,22 +1007,34 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:33.221 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:33.221 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method9261 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static77
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:34.388 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:34.388 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1555 ()V couldn't be decompiled.
 ```
+</details>
 
 # Static81
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:34.404 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:34.405 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1579 (Ljava/lang/String;)V couldn't be decompiled.
 ```
+</details>
 
 # Static86
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:34.441 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1652 ()V couldn't be decompiled.
@@ -756,16 +1051,21 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:34.709 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:34.717 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1670 (I)V couldn't be decompiled.
 ```
+</details>
 
 # Static95
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:34.801 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:34.801 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1833 (Ljava/lang/Class;Ljava/lang/String;)Z couldn't be decompiled.
 ```
+</details>
 
 <details>
-    <summary>2011 Jagex</summary>
+    <summary>Obfuscated Bytecode</summary>
 
 ```
 .method static final a : (Ljava/lang/Class;ZLjava/lang/String;)Z
@@ -985,7 +1285,7 @@ L388:
 </details>
 
 <details>
-    <summary>2011 Deob</summary>
+    <summary>2011 Deob Bytecode</summary>
 
 ```
 .method static final method830 : (Ljava/lang/Class;ZLjava/lang/String;)Z
@@ -1166,7 +1466,7 @@ L266:
 </details>
 
 <details>
-    <summary>OpenRS2 Deob</summary>
+    <summary>OpenRS2 Deob Bytecode</summary>
 
 ```
 .method public static method1833 : (Ljava/lang/Class;Ljava/lang/String;)Z
@@ -1377,6 +1677,9 @@ L315:
 
 # client
 
+<details>
+    <summary>Fernflower Log</summary>
+
 ```
 02:04:34.853 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Heavily obfuscated exception ranges found!
 02:04:34.859 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method main ([Ljava/lang/String;)V couldn't be decompiled.
@@ -1395,8 +1698,12 @@ L315:
 02:04:34.957 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:34.957 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method init ()V couldn't be decompiled.
 ```
+</details>
 
 # oa
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:35.221 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
@@ -1406,16 +1713,21 @@ L315:
 02:04:35.238 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method8029 (Ljava/awt/Canvas;II)V couldn't be decompiled.
 02:04:35.256 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method7994 ()V couldn't be decompiled.
 ```
+</details>
 
 # p
+
+<details>
+    <summary>Fernflower Log</summary>
 
 ```
 02:04:35.267 [main] ERROR o.o.decompiler.Slf4jFernflowerLogger - Statement cannot be decomposed although reducible!
 02:04:35.267 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method6448 ([Ljava/awt/Rectangle;III)V couldn't be decompiled.
 ```
+</details>
 
 <details>
-    <summary>2011 Jagex</summary>
+    <summary>Obfuscated Bytecode</summary>
 
 ```
 .method final a : ([Ljava/awt/Rectangle;III)V
@@ -1483,7 +1795,7 @@ L105:
 </details>
 
 <details>
-    <summary>2011 Deob</summary>
+    <summary>2011 Deob Bytecode</summary>
 
 ```
 .method final method2770 : ([Ljava/awt/Rectangle;III)V
@@ -1563,7 +1875,7 @@ L105:
 </details>
 
 <details>
-    <summary>OpenRS2 Deob</summary>
+    <summary>OpenRS2 Deob Bytecode</summary>
 
 ```
 .method public method6448 : ([Ljava/awt/Rectangle;III)V
