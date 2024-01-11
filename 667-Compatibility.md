@@ -764,6 +764,617 @@ Obfuscated client has 896 classes and 10158 methods.
 02:04:34.801 [main] WARN  o.o.decompiler.Slf4jFernflowerLogger - Method method1833 (Ljava/lang/Class;Ljava/lang/String;)Z couldn't be decompiled.
 ```
 
+<details>
+    <summary>2011 Jagex</summary>
+
+```
+.method static final a : (Ljava/lang/Class;ZLjava/lang/String;)Z
+    .code stack 7 locals 9
+L0:     iload_1
+L1:     iconst_1
+L2:     if_icmpeq L14
+L5:     bipush 100
+L7:     invokestatic Method cu g (B)V
+L10:    goto L14
+L13:    athrow
+L14:    getstatic Field cu P I
+L17:    iconst_1
+L18:    iadd
+L19:    putstatic Field cu P I
+L22:    getstatic Field ef g Ljava/util/Hashtable;
+L25:    aload_2
+L26:    invokevirtual Method java/util/Hashtable get (Ljava/lang/Object;)Ljava/lang/Object;
+L29:    checkcast java/lang/Class
+L32:    astore_3
+L33:    aload_3
+L34:    ifnull L57
+        .catch java/lang/NoSuchMethodException from L37 to L54 using L54
+        .catch java/lang/NoSuchMethodException from L33 to L48 using L51
+L37:    aload_3
+L38:    invokevirtual Method java/lang/Class getClassLoader ()Ljava/lang/ClassLoader;
+L41:    aload_0
+L42:    invokevirtual Method java/lang/Class getClassLoader ()Ljava/lang/ClassLoader;
+L45:    if_acmpeq L55
+L48:    goto L52
+L51:    athrow
+L52:    iconst_0
+L53:    ireturn
+L54:    athrow
+L55:    iconst_1
+L56:    ireturn
+L57:    aconst_null
+L58:    astore 4
+L60:    aload 4
+L62:    ifnonnull L77
+L65:    getstatic Field er c Ljava/util/Hashtable;
+L68:    aload_2
+L69:    invokevirtual Method java/util/Hashtable get (Ljava/lang/Object;)Ljava/lang/Object;
+L72:    checkcast java/io/File
+L75:    astore 4
+L77:    aload 4
+L79:    ifnull L303
+        .catch java/lang/NoSuchMethodException from L82 to L254 using L254
+        .catch java/lang/Throwable from L82 to L254 using L299
+L82:    new java/io/File
+L85:    dup
+L86:    aload 4
+L88:    invokevirtual Method java/io/File getCanonicalPath ()Ljava/lang/String;
+L91:    invokespecial Method java/io/File <init> (Ljava/lang/String;)V
+L94:    astore 4
+L96:    getstatic Field cu qb [Ljava/lang/String;
+L99:    bipush 34
+L101:   aaload
+L102:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L105:   astore 5
+L107:   getstatic Field cu qb [Ljava/lang/String;
+L110:   bipush 32
+L112:   aaload
+L113:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L116:   astore 6
+L118:   aload 6
+L120:   getstatic Field cu qb [Ljava/lang/String;
+L123:   bipush 30
+L125:   aaload
+L126:   iconst_1
+L127:   anewarray java/lang/Class
+L130:   dup
+L131:   iconst_0
+L132:   getstatic Field java/lang/Boolean TYPE Ljava/lang/Class;
+L135:   aastore
+L136:   invokevirtual Method java/lang/Class getDeclaredMethod (Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+L139:   astore 7
+L141:   aload 5
+L143:   getstatic Field cu qb [Ljava/lang/String;
+L146:   bipush 31
+L148:   aaload
+L149:   iconst_2
+L150:   anewarray java/lang/Class
+L153:   dup
+L154:   iconst_0
+L155:   getstatic Field cu qb [Ljava/lang/String;
+L158:   bipush 33
+L160:   aaload
+L161:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L164:   aastore
+L165:   dup
+L166:   iconst_1
+L167:   getstatic Field cu qb [Ljava/lang/String;
+L170:   bipush 28
+L172:   aaload
+L173:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L176:   aastore
+L177:   invokevirtual Method java/lang/Class getDeclaredMethod (Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+L180:   astore 8
+L182:   aload 7
+L184:   aload 8
+L186:   iconst_1
+L187:   anewarray java/lang/Object
+L190:   dup
+L191:   iconst_0
+L192:   getstatic Field java/lang/Boolean TRUE Ljava/lang/Boolean;
+L195:   aastore
+L196:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L199:   pop
+L200:   aload 8
+L202:   invokestatic Method java/lang/Runtime getRuntime ()Ljava/lang/Runtime;
+L205:   iconst_2
+L206:   anewarray java/lang/Object
+L209:   dup
+L210:   iconst_0
+L211:   aload_0
+L212:   aastore
+L213:   dup
+L214:   iconst_1
+L215:   aload 4
+L217:   invokevirtual Method java/io/File getPath ()Ljava/lang/String;
+L220:   aastore
+L221:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L224:   pop
+L225:   aload 7
+L227:   aload 8
+L229:   iconst_1
+L230:   anewarray java/lang/Object
+L233:   dup
+L234:   iconst_0
+L235:   getstatic Field java/lang/Boolean FALSE Ljava/lang/Boolean;
+L238:   aastore
+L239:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L242:   pop
+L243:   getstatic Field ef g Ljava/util/Hashtable;
+L246:   aload_2
+L247:   aload_0
+L248:   invokevirtual Method java/util/Hashtable put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+L251:   pop
+L252:   iconst_1
+L253:   ireturn
+        .catch java/lang/NoSuchMethodException from L254 to L279 using L279
+        .catch java/lang/RuntimeException from L0 to L305 using L305
+L254:   pop
+L255:   aload 4
+L257:   invokevirtual Method java/io/File getPath ()Ljava/lang/String;
+L260:   invokestatic Method java/lang/System load (Ljava/lang/String;)V
+L263:   getstatic Field ef g Ljava/util/Hashtable;
+L266:   aload_2
+L267:   getstatic Field cu Q Ljava/lang/Class;
+L270:   ifnull L280
+L273:   getstatic Field cu Q Ljava/lang/Class;
+L276:   goto L293
+L279:   athrow
+L280:   getstatic Field cu qb [Ljava/lang/String;
+L283:   bipush 29
+L285:   aaload
+L286:   invokestatic Method cu a (Ljava/lang/String;)Ljava/lang/Class;
+L289:   dup
+L290:   putstatic Field cu Q Ljava/lang/Class;
+L293:   invokevirtual Method java/util/Hashtable put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+L296:   pop
+L297:   iconst_1
+L298:   ireturn
+L299:   pop
+L300:   goto L303
+L303:   iconst_0
+L304:   ireturn
+L305:   astore_3
+L306:   aload_3
+L307:   new java/lang/StringBuffer
+L310:   dup
+L311:   getstatic Field cu qb [Ljava/lang/String;
+L314:   bipush 27
+L316:   aaload
+L317:   invokespecial Method java/lang/StringBuffer <init> (Ljava/lang/String;)V
+L320:   aload_0
+L321:   ifnull L333
+L324:   getstatic Field cu qb [Ljava/lang/String;
+L327:   iconst_4
+L328:   aaload
+L329:   goto L338
+L332:   athrow
+L333:   getstatic Field cu qb [Ljava/lang/String;
+L336:   iconst_2
+L337:   aaload
+        .catch java/lang/NoSuchMethodException from L338 to L367 using L367
+        .catch java/lang/NoSuchMethodException from L306 to L332 using L332
+        .catch java/lang/NoSuchMethodException from L0 to L10 using L13
+L338:   invokevirtual Method java/lang/StringBuffer append (Ljava/lang/String;)Ljava/lang/StringBuffer;
+L341:   bipush 44
+L343:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L346:   iload_1
+L347:   invokevirtual Method java/lang/StringBuffer append (Z)Ljava/lang/StringBuffer;
+L350:   bipush 44
+L352:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L355:   aload_2
+L356:   ifnull L368
+L359:   getstatic Field cu qb [Ljava/lang/String;
+L362:   iconst_4
+L363:   aaload
+L364:   goto L373
+L367:   athrow
+L368:   getstatic Field cu qb [Ljava/lang/String;
+L371:   iconst_2
+L372:   aaload
+L373:   invokevirtual Method java/lang/StringBuffer append (Ljava/lang/String;)Ljava/lang/StringBuffer;
+L376:   bipush 41
+L378:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L381:   invokevirtual Method java/lang/StringBuffer toString ()Ljava/lang/String;
+L384:   invokestatic Method hd a (Ljava/lang/Throwable;Ljava/lang/String;)Lfl;
+L387:   athrow
+L388:   
+    .end code
+.end method
+```
+</details>
+
+<details>
+    <summary>2011 Deob</summary>
+
+```
+.method static final method830 : (Ljava/lang/Class;ZLjava/lang/String;)Z
+    .code stack 6 locals 9
+L0:     iload_1
+L1:     iconst_1
+L2:     if_icmpeq L10
+L5:     bipush 100
+L7:     invokestatic Method Animable_Sub1_Sub1 method827 (B)V
+L10:    getstatic Field Animable_Sub1_Sub1 anInt10591 I
+L13:    iconst_1
+L14:    iadd
+L15:    putstatic Field Animable_Sub1_Sub1 anInt10591 I
+L18:    getstatic Field Class71 aHashtable958 Ljava/util/Hashtable;
+L21:    aload_2
+L22:    invokevirtual Method java/util/Hashtable get (Ljava/lang/Object;)Ljava/lang/Object;
+L25:    checkcast java/lang/Class
+L28:    astore_3
+L29:    aload_3
+L30:    ifnull L48
+L33:    aload_3
+L34:    invokevirtual Method java/lang/Class getClassLoader ()Ljava/lang/ClassLoader;
+L37:    aload_0
+L38:    invokevirtual Method java/lang/Class getClassLoader ()Ljava/lang/ClassLoader;
+L41:    if_acmpeq L46
+L44:    iconst_0
+L45:    ireturn
+L46:    iconst_1
+L47:    ireturn
+L48:    aconst_null
+L49:    astore 4
+L51:    aload 4
+L53:    ifnonnull L68
+L56:    getstatic Field Class85 aHashtable1157 Ljava/util/Hashtable;
+L59:    aload_2
+L60:    invokevirtual Method java/util/Hashtable get (Ljava/lang/Object;)Ljava/lang/Object;
+L63:    checkcast java/io/File
+L66:    astore 4
+L68:    aload 4
+L70:    ifnull L264
+        .catch java/lang/NoSuchMethodException from L73 to L220 using L221
+        .catch java/lang/Throwable from L73 to L220 using L262
+L73:    new java/io/File
+L76:    dup
+L77:    aload 4
+L79:    invokevirtual Method java/io/File getCanonicalPath ()Ljava/lang/String;
+L82:    invokespecial Method java/io/File <init> (Ljava/lang/String;)V
+L85:    astore 4
+L87:    ldc "java.lang.Runtime"
+L89:    invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L92:    astore 5
+L94:    ldc "java.lang.reflect.AccessibleObject"
+L96:    invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L99:    astore 6
+L101:   aload 6
+L103:   ldc "setAccessible"
+L105:   iconst_1
+L106:   anewarray java/lang/Class
+L109:   dup
+L110:   iconst_0
+L111:   getstatic Field java/lang/Boolean TYPE Ljava/lang/Class;
+L114:   aastore
+L115:   invokevirtual Method java/lang/Class getDeclaredMethod (Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+L118:   astore 7
+L120:   aload 5
+L122:   ldc "load0"
+L124:   iconst_2
+L125:   anewarray java/lang/Class
+L128:   dup
+L129:   iconst_0
+L130:   ldc "java.lang.Class"
+L132:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L135:   aastore
+L136:   dup
+L137:   iconst_1
+L138:   ldc "java.lang.String"
+L140:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L143:   aastore
+L144:   invokevirtual Method java/lang/Class getDeclaredMethod (Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+L147:   astore 8
+L149:   aload 7
+L151:   aload 8
+L153:   iconst_1
+L154:   anewarray java/lang/Object
+L157:   dup
+L158:   iconst_0
+L159:   getstatic Field java/lang/Boolean TRUE Ljava/lang/Boolean;
+L162:   aastore
+L163:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L166:   pop
+L167:   aload 8
+L169:   invokestatic Method java/lang/Runtime getRuntime ()Ljava/lang/Runtime;
+L172:   iconst_2
+L173:   anewarray java/lang/Object
+L176:   dup
+L177:   iconst_0
+L178:   aload_0
+L179:   aastore
+L180:   dup
+L181:   iconst_1
+L182:   aload 4
+L184:   invokevirtual Method java/io/File getPath ()Ljava/lang/String;
+L187:   aastore
+L188:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L191:   pop
+L192:   aload 7
+L194:   aload 8
+L196:   iconst_1
+L197:   anewarray java/lang/Object
+L200:   dup
+L201:   iconst_0
+L202:   getstatic Field java/lang/Boolean FALSE Ljava/lang/Boolean;
+L205:   aastore
+L206:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L209:   pop
+L210:   getstatic Field Class71 aHashtable958 Ljava/util/Hashtable;
+L213:   aload_2
+L214:   aload_0
+L215:   invokevirtual Method java/util/Hashtable put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+L218:   pop
+L219:   iconst_1
+L220:   ireturn
+L221:   astore 5
+L223:   aload 4
+L225:   invokevirtual Method java/io/File getPath ()Ljava/lang/String;
+L228:   invokestatic Method java/lang/System load (Ljava/lang/String;)V
+L231:   getstatic Field Class71 aHashtable958 Ljava/util/Hashtable;
+L234:   aload_2
+L235:   getstatic Field Animable_Sub1_Sub1 aClass10619 Ljava/lang/Class;
+L238:   ifnonnull L253
+L241:   ldc "Class304"
+L243:   invokestatic Method Animable_Sub1_Sub1 method832 (Ljava/lang/String;)Ljava/lang/Class;
+L246:   dup
+L247:   putstatic Field Animable_Sub1_Sub1 aClass10619 Ljava/lang/Class;
+L250:   goto L256
+L253:   getstatic Field Animable_Sub1_Sub1 aClass10619 Ljava/lang/Class;
+L256:   invokevirtual Method java/util/Hashtable put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+L259:   pop
+L260:   iconst_1
+L261:   ireturn
+L262:   astore 5
+L264:   iconst_0
+L265:   ireturn
+L266:   
+        .linenumbertable
+            L0 325
+            L5 326
+            L10 328
+            L18 329
+            L29 330
+            L33 331
+            L44 332
+            L46 334
+            L48 336
+            L51 337
+            L56 338
+            L68 340
+            L73 342
+            L87 343
+            L94 344
+            L101 345
+            L120 346
+            L149 347
+            L167 348
+            L192 349
+            L210 350
+            L219 351
+            L221 352
+            L223 353
+            L231 354
+            L260 355
+            L262 356
+            L264 360
+        .end linenumbertable
+    .end code
+.end method
+```
+</details>
+
+<details>
+    <summary>OpenRS2 Deob</summary>
+
+```
+.method public static method1833 : (Ljava/lang/Class;Ljava/lang/String;)Z
+    .code stack 6 locals 8
+L0:     goto L4
+L3:     athrow
+L4:     getstatic Field Static139 aHashtable2 Ljava/util/Hashtable;
+L7:     aload_1
+L8:     invokevirtual Method java/util/Hashtable get (Ljava/lang/Object;)Ljava/lang/Object;
+L11:    checkcast java/lang/Class
+L14:    astore_2
+L15:    aload_2
+L16:    ifnull L39
+        .catch java/lang/NoSuchMethodException from L19 to L36 using L36
+        .catch java/lang/NoSuchMethodException from L15 to L30 using L33
+L19:    aload_2
+L20:    invokevirtual Method java/lang/Class getClassLoader ()Ljava/lang/ClassLoader;
+L23:    aload_0
+L24:    invokevirtual Method java/lang/Class getClassLoader ()Ljava/lang/ClassLoader;
+L27:    if_acmpeq L37
+L30:    goto L34
+L33:    athrow
+L34:    iconst_0
+L35:    ireturn
+L36:    athrow
+L37:    iconst_1
+L38:    ireturn
+L39:    aconst_null
+L40:    astore_3
+L41:    aload_3
+L42:    ifnonnull L56
+L45:    getstatic Field Static156 aHashtable3 Ljava/util/Hashtable;
+L48:    aload_1
+L49:    invokevirtual Method java/util/Hashtable get (Ljava/lang/Object;)Ljava/lang/Object;
+L52:    checkcast java/io/File
+L55:    astore_3
+L56:    aload_3
+L57:    ifnull L246
+        .catch java/lang/NoSuchMethodException from L60 to L205 using L205
+        .catch java/lang/Throwable from L60 to L205 using L245
+L60:    new java/io/File
+L63:    dup
+L64:    aload_3
+L65:    invokevirtual Method java/io/File getCanonicalPath ()Ljava/lang/String;
+L68:    invokespecial Method java/io/File <init> (Ljava/lang/String;)V
+L71:    astore_3
+L72:    ldc "java.lang.Runtime"
+L74:    invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L77:    astore 4
+L79:    ldc "java.lang.reflect.AccessibleObject"
+L81:    invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L84:    astore 5
+L86:    aload 5
+L88:    ldc "setAccessible"
+L90:    iconst_1
+L91:    anewarray java/lang/Class
+L94:    dup
+L95:    iconst_0
+L96:    getstatic Field java/lang/Boolean TYPE Ljava/lang/Class;
+L99:    aastore
+L100:   invokevirtual Method java/lang/Class getDeclaredMethod (Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+L103:   astore 6
+L105:   aload 4
+L107:   ldc "load0"
+L109:   iconst_2
+L110:   anewarray java/lang/Class
+L113:   dup
+L114:   iconst_0
+L115:   ldc "java.lang.Class"
+L117:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L120:   aastore
+L121:   dup
+L122:   iconst_1
+L123:   ldc "java.lang.String"
+L125:   invokestatic Method java/lang/Class forName (Ljava/lang/String;)Ljava/lang/Class;
+L128:   aastore
+L129:   invokevirtual Method java/lang/Class getDeclaredMethod (Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+L132:   astore 7
+L134:   aload 6
+L136:   aload 7
+L138:   iconst_1
+L139:   anewarray java/lang/Object
+L142:   dup
+L143:   iconst_0
+L144:   getstatic Field java/lang/Boolean TRUE Ljava/lang/Boolean;
+L147:   aastore
+L148:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L151:   pop
+L152:   aload 7
+L154:   invokestatic Method java/lang/Runtime getRuntime ()Ljava/lang/Runtime;
+L157:   iconst_2
+L158:   anewarray java/lang/Object
+L161:   dup
+L162:   iconst_0
+L163:   aload_0
+L164:   aastore
+L165:   dup
+L166:   iconst_1
+L167:   aload_3
+L168:   invokevirtual Method java/io/File getPath ()Ljava/lang/String;
+L171:   aastore
+L172:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L175:   pop
+L176:   aload 6
+L178:   aload 7
+L180:   iconst_1
+L181:   anewarray java/lang/Object
+L184:   dup
+L185:   iconst_0
+L186:   getstatic Field java/lang/Boolean FALSE Ljava/lang/Boolean;
+L189:   aastore
+L190:   invokevirtual Method java/lang/reflect/Method invoke (Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+L193:   pop
+L194:   getstatic Field Static139 aHashtable2 Ljava/util/Hashtable;
+L197:   aload_1
+L198:   aload_0
+L199:   invokevirtual Method java/util/Hashtable put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+L202:   pop
+L203:   iconst_1
+L204:   ireturn
+        .catch java/lang/NoSuchMethodException from L205 to L229 using L229
+        .catch java/lang/RuntimeException from L0 to L248 using L248
+L205:   pop
+L206:   aload_3
+L207:   invokevirtual Method java/io/File getPath ()Ljava/lang/String;
+L210:   invokestatic Method java/lang/System load (Ljava/lang/String;)V
+L213:   getstatic Field Static139 aHashtable2 Ljava/util/Hashtable;
+L216:   aload_1
+L217:   getstatic Field Static95 aClass6 Ljava/lang/Class;
+L220:   ifnull L230
+L223:   getstatic Field Static95 aClass6 Ljava/lang/Class;
+L226:   goto L239
+L229:   athrow
+L230:   ldc "sca"
+L232:   invokestatic Method Class8_Sub2_Sub2_Sub1 a (Ljava/lang/String;)Ljava/lang/Class;
+L235:   dup
+L236:   putstatic Field Static95 aClass6 Ljava/lang/Class;
+L239:   invokevirtual Method java/util/Hashtable put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+L242:   pop
+L243:   iconst_1
+L244:   ireturn
+L245:   pop
+L246:   iconst_0
+L247:   ireturn
+L248:   astore_2
+L249:   aload_2
+L250:   new java/lang/StringBuffer
+L253:   dup
+L254:   ldc "cu.IA("
+L256:   invokespecial Method java/lang/StringBuffer <init> (Ljava/lang/String;)V
+L259:   aload_0
+L260:   ifnull L269
+L263:   ldc "{...}"
+L265:   goto L271
+L268:   athrow
+L269:   ldc "null"
+        .catch java/lang/NoSuchMethodException from L271 to L297 using L297
+        .catch java/lang/NoSuchMethodException from L249 to L268 using L268
+        .catch java/lang/NoSuchMethodException from L0 to L3 using L3
+L271:   invokevirtual Method java/lang/StringBuffer append (Ljava/lang/String;)Ljava/lang/StringBuffer;
+L274:   bipush 44
+L276:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L279:   iconst_1
+L280:   invokevirtual Method java/lang/StringBuffer append (Z)Ljava/lang/StringBuffer;
+L283:   bipush 44
+L285:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L288:   aload_1
+L289:   ifnull L298
+L292:   ldc "{...}"
+L294:   goto L300
+L297:   athrow
+L298:   ldc "null"
+L300:   invokevirtual Method java/lang/StringBuffer append (Ljava/lang/String;)Ljava/lang/StringBuffer;
+L303:   bipush 41
+L305:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L308:   invokevirtual Method java/lang/StringBuffer toString ()Ljava/lang/String;
+L311:   invokestatic Method Static233 method3380 (Ljava/lang/Throwable;Ljava/lang/String;)LRuntimeException_Sub1;
+L314:   athrow
+L315:   
+        .attribute OriginalPcTable b'\x00\x97\x00\x03\x00\x06\x00\x04\x00\x0B\x00\x07\x00\x0C\x00\x08\x00\x0D\x00\x0B\x00\x0E\x00\x0E\x00\x0F\x00\x0F\x00\x10\x00\x10\x00\x11\x00\x13\x00\x12\x00\x14\x00\x13\x00\x17\x00\x14\x00\x18\x00\x15\x00\x1B\x00\x16\x00\x1E\x00\x17\x00\x21\x00\x18\x00\x22\x00\x19\x00\x23\x00\x1A\x00\x24\x00\x1B\x00\x25\x00\x1C\x00\x26\x00\x1D\x00\x27\x00\x1E\x00\x28\x00\x1F\x00\x29\x00\x20\x00\x2A\x00\x21\x00\x2D\x00\x22\x00\x30\x00\x23\x00\x31\x00\x24\x00\x34\x00\x25\x00\x37\x00\x26\x00\x38\x00\x27\x00\x39\x00\x28\x00\x3C\x00\x29\x00\x3F\x00\x2A\x00\x40\x00\x2B\x00\x41\x00\x2C\x00\x44\x00\x2D\x00\x47\x00\x2E\x00\x4A\x00\x32\x00\x4D\x00\x33\x00\x51\x00\x37\x00\x54\x00\x38\x00\x56\x00\x39\x00\x5A\x00\x3D\x00\x5B\x00\x3E\x00\x5E\x00\x3F\x00\x5F\x00\x40\x00\x60\x00\x41\x00\x63\x00\x42\x00\x64\x00\x43\x00\x67\x00\x44\x00\x69\x00\x45\x00\x6D\x00\x49\x00\x6E\x00\x4A\x00\x71\x00\x4B\x00\x72\x00\x4C\x00\x75\x00\x50\x00\x78\x00\x51\x00\x79\x00\x52\x00\x7A\x00\x53\x00\x7D\x00\x57\x00\x80\x00\x58\x00\x81\x00\x59\x00\x84\x00\x5A\x00\x86\x00\x5B\x00\x88\x00\x5C\x00\x8A\x00\x5D\x00\x8B\x00\x5E\x00\x8E\x00\x5F\x00\x8F\x00\x60\x00\x90\x00\x61\x00\x93\x00\x62\x00\x94\x00\x63\x00\x97\x00\x64\x00\x98\x00\x65\x00\x9A\x00\x66\x00\x9D\x00\x67\x00\x9E\x00\x68\x00\xA1\x00\x69\x00\xA2\x00\x6A\x00\xA3\x00\x6B\x00\xA4\x00\x6C\x00\xA5\x00\x6D\x00\xA6\x00\x6E\x00\xA7\x00\x6F\x00\xA8\x00\x70\x00\xAB\x00\x71\x00\xAC\x00\x72\x00\xAF\x00\x73\x00\xB0\x00\x74\x00\xB2\x00\x75\x00\xB4\x00\x76\x00\xB5\x00\x77\x00\xB8\x00\x78\x00\xB9\x00\x79\x00\xBA\x00\x7A\x00\xBD\x00\x7B\x00\xBE\x00\x7C\x00\xC1\x00\x7D\x00\xC2\x00\x7E\x00\xC5\x00\x7F\x00\xC6\x00\x80\x00\xC7\x00\x81\x00\xCA\x00\x82\x00\xCB\x00\x83\x00\xCC\x00\x84\x00\xCD\x00\x85\x00\xCE\x00\x86\x00\xCF\x00\x87\x00\xD2\x00\x88\x00\xD5\x00\x89\x00\xD8\x00\x8A\x00\xD9\x00\x8B\x00\xDC\x00\x8C\x00\xDF\x00\x8D\x00\xE2\x00\x8E\x00\xE5\x00\x8F\x00\xE8\x00\x93\x00\xEB\x00\x94\x00\xEC\x00\x95\x00\xEF\x00\x96\x00\xF2\x00\x97\x00\xF3\x00\x98\x00\xF4\x00\x99\x00\xF5\x00\x9A\x00\xF6\x00\x9C\x00\xF7\x00\x9D\x00\xF8\x00\x9E\x00\xF9\x00\x9F\x00\xFA\x00\xA0\x00\xFD\x00\xA1\x01\x00\x00\xA5\x01\x03\x00\xA6\x01\x04\x00\xA7\x01\x09\x00\xAB\x01\x0C\x00\xAC\x01\x0F\x00\xB0\x01\x12\x00\xB1\x01\x14\x00\xB2\x01\x18\x00\xB4\x01\x1B\x00\xB5\x01\x1D\x00\xB6\x01\x20\x00\xB7\x01\x21\x00\xB8\x01\x26\x00\xBC\x01\x29\x00\xBD\x01\x2C\x00\xC1\x01\x2F\x00\xC2\x01\x31\x00\xC3\x01\x34\x00\xC4\x01\x37\x00\xC5\x01\x3A\x00\xC6\x00\x00'
+    .end code
+    .runtime invisible annotations
+        .annotation Lorg/openrs2/deob/annotation/OriginalMember;
+            owner = string "client!cu"
+            name = string a
+            descriptor = string (Ljava/lang/Class;ZLjava/lang/String;)Z
+        .end annotation
+    .end runtime
+    .runtime invisible paramannotations
+        .paramannotation
+            .annotation Lorg/openrs2/deob/annotation/OriginalArg;
+                value = int 0
+            .end annotation
+        .end paramannotation
+        .paramannotation
+            .annotation Lorg/openrs2/deob/annotation/OriginalArg;
+                value = int 2
+            .end annotation
+        .end paramannotation
+    .end runtime
+    .methodparameters
+        [0]
+        [0]
+    .end methodparameters
+.end method
+```
+</details>
+
 # client
 
 ```
