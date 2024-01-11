@@ -4,6 +4,11 @@ Obfuscated client has 896 classes and 10158 methods.
 
 210 methods failed to decompile - that makes it **97.9% decompiled!**
 
+Bytecode dumps for analysis:  
+https://media.itspazaz.com/2024/01/2011-jagex.zip  
+https://media.itspazaz.com/2024/01/2011-deob.zip  
+https://media.itspazaz.com/2024/01/openrs2-deob.zip
+
 # Applet_Sub1
 
 <details>
