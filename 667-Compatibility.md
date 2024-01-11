@@ -2479,6 +2479,353 @@ WARN  - Method method3166 (LClass19;)V couldn't be decompiled.
 ```
 </details>
 
+<details>
+    <summary>Obfuscated Bytecode</summary>
+
+```
+.method private final a : (ILha;)V
+    .code stack 9 locals 7
+L0:     iload_1
+L1:     ifeq L15
+L4:     aload_0
+L5:     bipush -82
+L7:     aconst_null
+L8:     invokespecial Method gm a (ILha;)V
+L11:    goto L15
+L14:    athrow
+L15:    getstatic Field mba E Lsb;
+L18:    astore_3
+L19:    aload_3
+L20:    iload_1
+L21:    iconst_m1
+L22:    ixor
+L23:    aload_0
+L24:    getfield Field gm B I
+L27:    invokevirtual Method sb b (II)Z
+L30:    istore 4
+L32:    iload 4
+L34:    ifeq L138
+L37:    aload_2
+L38:    ldc 16777215
+L40:    fconst_0
+L41:    fconst_0
+L42:    fconst_1
+L43:    fconst_0
+L44:    fconst_0
+L45:    invokevirtual Method ha ZA (IFFFFF)V
+L48:    aload_0
+L49:    getfield Field gm B I
+L52:    iload_1
+L53:    bipush 7
+L55:    iadd
+L56:    iconst_0
+L57:    getstatic Field mba E Lsb;
+L60:    invokestatic Method dp a (IIILsb;)Ldv;
+L63:    astore 5
+L65:    aload_0
+L66:    aload_2
+L67:    aload 5
+L69:    ldc 1099776
+L71:    iconst_0
+L72:    sipush 255
+L75:    iconst_1
+L76:    invokevirtual Method ha a (Ldv;IIII)Lka;
+L79:    putfield Field gm C Lka;
+L82:    aload_0
+L83:    getfield Field gm C Lka;
+L86:    invokevirtual Method ka b ()[B
+L89:    astore 6
+        .catch java/lang/Exception from L91 to L125 using L128
+        .catch java/lang/Exception from L15 to L134 using L137
+        .catch java/lang/RuntimeException from L0 to L146 using L147
+L91:    aload 6
+L93:    ifnull L129
+L96:    aload_0
+L97:    aload 6
+L99:    arraylength
+L100:   newarray byte
+L102:   putfield Field gm n [B
+L105:   aload 6
+L107:   iconst_0
+L108:   aload_0
+L109:   getfield Field gm n [B
+L112:   iconst_0
+L113:   aload 6
+L115:   arraylength
+L116:   invokestatic Method si a ([BI[BII)V
+L119:   getstatic Field client sb I
+L122:   ifeq L138
+L125:   goto L129
+L128:   athrow
+L129:   aload_0
+L130:   aconst_null
+L131:   putfield Field gm n [B
+L134:   goto L138
+L137:   pop
+L138:   getstatic Field gm b I
+L141:   iconst_1
+L142:   iadd
+L143:   putstatic Field gm b I
+L146:   return
+L147:   astore_3
+        .catch java/lang/Exception from L148 to L183 using L183
+        .catch java/lang/Exception from L0 to L11 using L14
+L148:   aload_3
+L149:   new java/lang/StringBuffer
+L152:   dup
+L153:   getstatic Field gm L [Ljava/lang/String;
+L156:   bipush 8
+L158:   aaload
+L159:   invokespecial Method java/lang/StringBuffer <init> (Ljava/lang/String;)V
+L162:   iload_1
+L163:   invokevirtual Method java/lang/StringBuffer append (I)Ljava/lang/StringBuffer;
+L166:   bipush 44
+L168:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L171:   aload_2
+L172:   ifnull L184
+L175:   getstatic Field gm L [Ljava/lang/String;
+L178:   iconst_2
+L179:   aaload
+L180:   goto L189
+L183:   athrow
+L184:   getstatic Field gm L [Ljava/lang/String;
+L187:   iconst_1
+L188:   aaload
+L189:   invokevirtual Method java/lang/StringBuffer append (Ljava/lang/String;)Ljava/lang/StringBuffer;
+L192:   bipush 41
+L194:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L197:   invokevirtual Method java/lang/StringBuffer toString ()Ljava/lang/String;
+L200:   invokestatic Method hd a (Ljava/lang/Throwable;Ljava/lang/String;)Lfl;
+L203:   athrow
+L204:   
+    .end code
+.end method
+```
+</details>
+
+<details>
+    <summary>2011 Deob Bytecode</summary>
+
+```
+.method private final method1223 : (ILGraphicsToolkit;)V
+    .code stack 7 locals 7
+L0:     iload_1
+L1:     ifeq L11
+L4:     aload_0
+L5:     bipush -82
+L7:     aconst_null
+L8:     invokespecial Method Class119 method1223 (ILGraphicsToolkit;)V
+        .catch java/lang/Exception from L11 to L123 using L126
+L11:    getstatic Field Class188_Sub2_Sub2 aClass302_9361 LClass302;
+L14:    astore_3
+L15:    aload_3
+L16:    iload_1
+L17:    iconst_m1
+L18:    ixor
+L19:    aload_0
+L20:    getfield Field Class119 anInt1501 I
+L23:    invokevirtual Method Class302 method3536 (II)Z
+L26:    istore 4
+L28:    iload 4
+L30:    ifeq L123
+L33:    aload_2
+L34:    ldc 16777215
+L36:    fconst_0
+L37:    fconst_0
+L38:    fconst_1
+L39:    fconst_0
+L40:    fconst_0
+L41:    invokevirtual Method GraphicsToolkit ZA (IFFFFF)V
+L44:    aload_0
+L45:    getfield Field Class119 anInt1501 I
+L48:    iload_1
+L49:    bipush 7
+L51:    iadd
+L52:    iconst_0
+L53:    getstatic Field Class188_Sub2_Sub2 aClass302_9361 LClass302;
+L56:    invokestatic Method Renderer method3448 (IIILClass302;)LModel;
+L59:    astore 5
+L61:    aload_0
+L62:    aload_2
+L63:    aload 5
+L65:    ldc 1099776
+L67:    iconst_0
+L68:    sipush 255
+L71:    iconst_1
+L72:    invokevirtual Method GraphicsToolkit a (LModel;IIII)LDrawableModel;
+L75:    putfield Field Class119 aDrawableModel1504 LDrawableModel;
+L78:    aload_0
+L79:    getfield Field Class119 aDrawableModel1504 LDrawableModel;
+L82:    invokevirtual Method DrawableModel method627 ()[B
+L85:    astore 6
+L87:    aload 6
+L89:    ifnull L118
+L92:    aload_0
+L93:    aload 6
+L95:    arraylength
+L96:    newarray byte
+L98:    putfield Field Class119 aByteArray1487 [B
+L101:   aload 6
+L103:   iconst_0
+L104:   aload_0
+L105:   getfield Field Class119 aByteArray1487 [B
+L108:   iconst_0
+L109:   aload 6
+L111:   arraylength
+L112:   invokestatic Method Class311 method3608 ([BI[BII)V
+L115:   goto L123
+L118:   aload_0
+L119:   aconst_null
+L120:   putfield Field Class119 aByteArray1487 [B
+L123:   goto L127
+L126:   astore_3
+L127:   getstatic Field Class119 anInt1513 I
+L130:   iconst_1
+L131:   iadd
+L132:   putstatic Field Class119 anInt1513 I
+L135:   return
+L136:   
+        .linenumbertable
+            L0 191
+            L4 192
+            L11 195
+            L15 196
+            L28 197
+            L33 198
+            L44 199
+            L61 200
+            L78 201
+            L87 202
+            L92 203
+            L101 204
+            L118 206
+            L123 211
+            L126 209
+            L127 212
+            L135 213
+        .end linenumbertable
+    .end code
+.end method
+```
+</details>
+
+<details>
+    <summary>OpenRS2 Deob Bytecode</summary>
+
+```
+.method private method3166 : (LClass19;)V
+    .code stack 7 locals 6
+L0:     goto L4
+L3:     athrow
+L4:     getstatic Field Static391 aClass332_80 LClass332;
+L7:     astore_2
+L8:     aload_2
+L9:     aload_0
+L10:    getfield Field Class148 anInt3524 I
+L13:    invokevirtual Method Class332 method7614 (I)Z
+L16:    istore_3
+L17:    iload_3
+L18:    ifeq L112
+L21:    aload_1
+L22:    ldc 16777215
+L24:    fconst_0
+L25:    fconst_0
+L26:    fconst_1
+L27:    fconst_0
+L28:    fconst_0
+L29:    invokevirtual Method Class19 ZA (IFFFFF)V
+L32:    aload_0
+L33:    getfield Field Class148 anInt3524 I
+L36:    getstatic Field Static391 aClass332_80 LClass332;
+L39:    invokestatic Method Static123 method2201 (ILClass332;)LClass88;
+L42:    astore 4
+L44:    aload_0
+L45:    aload_1
+L46:    aload 4
+L48:    ldc_w 1099776
+L51:    iconst_0
+L52:    sipush 255
+L55:    iconst_1
+L56:    invokevirtual Method Class19 method7959 (LClass88;IIII)LClass114;
+L59:    putfield Field Class148 aClass114_2 LClass114;
+L62:    aload_0
+L63:    getfield Field Class148 aClass114_2 LClass114;
+L66:    invokevirtual Method Class114 method7496 ()[B
+L69:    astore 5
+        .catch java/lang/Exception from L71 to L102 using L102
+        .catch java/lang/Exception from L4 to L108 using L111
+        .catch java/lang/RuntimeException from L0 to L112 using L113
+L71:    aload 5
+L73:    ifnull L103
+L76:    aload_0
+L77:    aload 5
+L79:    arraylength
+L80:    newarray byte
+L82:    putfield Field Class148 aByteArray35 [B
+L85:    aload 5
+L87:    iconst_0
+L88:    aload_0
+L89:    getfield Field Class148 aByteArray35 [B
+L92:    iconst_0
+L93:    aload 5
+L95:    arraylength
+L96:    invokestatic Method Static740 method7701 ([BI[BII)V
+L99:    goto L112
+L102:   athrow
+L103:   aload_0
+L104:   aconst_null
+L105:   putfield Field Class148 aByteArray35 [B
+L108:   goto L112
+L111:   pop
+L112:   return
+L113:   astore_2
+        .catch java/lang/Exception from L114 to L143 using L143
+        .catch java/lang/Exception from L0 to L3 using L3
+L114:   aload_2
+L115:   new java/lang/StringBuffer
+L118:   dup
+L119:   ldc_w "gm.A("
+L122:   invokespecial Method java/lang/StringBuffer <init> (Ljava/lang/String;)V
+L125:   iconst_0
+L126:   invokevirtual Method java/lang/StringBuffer append (I)Ljava/lang/StringBuffer;
+L129:   bipush 44
+L131:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L134:   aload_1
+L135:   ifnull L144
+L138:   ldc "{...}"
+L140:   goto L146
+L143:   athrow
+L144:   ldc "null"
+L146:   invokevirtual Method java/lang/StringBuffer append (Ljava/lang/String;)Ljava/lang/StringBuffer;
+L149:   bipush 41
+L151:   invokevirtual Method java/lang/StringBuffer append (C)Ljava/lang/StringBuffer;
+L154:   invokevirtual Method java/lang/StringBuffer toString ()Ljava/lang/String;
+L157:   invokestatic Method Static233 method3380 (Ljava/lang/Throwable;Ljava/lang/String;)LRuntimeException_Sub1;
+L160:   athrow
+L161:   
+        .attribute OriginalPcTable b'\x00\x4D\x00\x03\x00\x07\x00\x04\x00\x08\x00\x07\x00\x09\x00\x08\x00\x0A\x00\x09\x00\x0E\x00\x0A\x00\x0F\x00\x0D\x00\x10\x00\x10\x00\x11\x00\x11\x00\x12\x00\x12\x00\x13\x00\x15\x00\x14\x00\x16\x00\x15\x00\x18\x00\x16\x00\x19\x00\x17\x00\x1A\x00\x18\x00\x1B\x00\x19\x00\x1C\x00\x1A\x00\x1D\x00\x1B\x00\x20\x00\x1C\x00\x21\x00\x1D\x00\x24\x00\x22\x00\x27\x00\x23\x00\x2A\x00\x24\x00\x2C\x00\x25\x00\x2D\x00\x26\x00\x2E\x00\x27\x00\x30\x00\x28\x00\x33\x00\x29\x00\x34\x00\x2A\x00\x37\x00\x2B\x00\x38\x00\x2C\x00\x3B\x00\x2D\x00\x3E\x00\x2E\x00\x3F\x00\x2F\x00\x42\x00\x30\x00\x45\x00\x31\x00\x47\x00\x32\x00\x49\x00\x33\x00\x4C\x00\x34\x00\x4D\x00\x35\x00\x4F\x00\x36\x00\x50\x00\x37\x00\x52\x00\x38\x00\x55\x00\x39\x00\x57\x00\x3A\x00\x58\x00\x3B\x00\x59\x00\x3C\x00\x5C\x00\x3D\x00\x5D\x00\x3E\x00\x5F\x00\x3F\x00\x60\x00\x40\x00\x63\x00\x42\x00\x66\x00\x44\x00\x67\x00\x45\x00\x68\x00\x46\x00\x69\x00\x47\x00\x6C\x00\x48\x00\x6F\x00\x49\x00\x70\x00\x4E\x00\x71\x00\x4F\x00\x72\x00\x50\x00\x73\x00\x51\x00\x76\x00\x52\x00\x7A\x00\x56\x00\x7E\x00\x58\x00\x81\x00\x59\x00\x83\x00\x5A\x00\x86\x00\x5B\x00\x87\x00\x5C\x00\x8C\x00\x60\x00\x8F\x00\x61\x00\x92\x00\x65\x00\x95\x00\x66\x00\x97\x00\x67\x00\x9A\x00\x68\x00\x9D\x00\x69\x00\xA0\x00\x6A\x00\x00'
+    .end code
+    .runtime invisible annotations
+        .annotation Lorg/openrs2/deob/annotation/OriginalMember;
+            owner = string "client!gm"
+            name = string a
+            descriptor = string "(ILclient!ha;)V"
+        .end annotation
+    .end runtime
+    .runtime invisible paramannotations
+        .paramannotation
+            .annotation Lorg/openrs2/deob/annotation/OriginalArg;
+                value = int 1
+            .end annotation
+        .end paramannotation
+    .end runtime
+    .methodparameters
+        [0]
+    .end methodparameters
+.end method
+```
+</details>
+
 # Class174
 
 <details>
